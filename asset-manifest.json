@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cricketteamapp/static/css/main.2ac86701.css",
+    "main.js": "/cricketteamapp/static/js/main.f6020d82.js",
+    "static/js/453.cd1c621a.chunk.js": "/cricketteamapp/static/js/453.cd1c621a.chunk.js",
+    "index.html": "/cricketteamapp/index.html",
+    "main.2ac86701.css.map": "/cricketteamapp/static/css/main.2ac86701.css.map",
+    "main.f6020d82.js.map": "/cricketteamapp/static/js/main.f6020d82.js.map",
+    "453.cd1c621a.chunk.js.map": "/cricketteamapp/static/js/453.cd1c621a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2ac86701.css",
+    "static/js/main.f6020d82.js"
+  ]
+}
